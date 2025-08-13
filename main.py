@@ -5,6 +5,6 @@ from unittest import main
 # Test your function by calling it here
 medical_data_visualizer.draw_cat_plot()
 medical_data_visualizer.draw_heat_map()
-
+print("Both plots have been saved as images.")
 # Run unit tests automatically
 main(module='test_module', exit=False)
